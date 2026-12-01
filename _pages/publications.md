@@ -7,31 +7,24 @@ redirect_from:
   - /publications
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
+{% if site.author.googlescholar %}
+  You can also find my articles on <u><a href="{{ site.author.googlescholar }}">my Google Scholar profile</a></u>.
 {% endif %}
 
-{% if author.orcid %}
-  Check out my ORCID profile for a comprehensive list of my work: <u><a href="{{author.orcid}}">{{author.orcid}}</a>.</u>
-{% endif %}
+## Under Review
 
-{% if author.researchgate %}
-  Visit my ResearchGate profile for more insights: <u><a href="{{author.researchgate}}">{{author.researchgate}}</a>.</u>
-{% endif %}
+1. **Randomized Coordinate Descent with Root Re-pairing for Stable ARX Model Estimation**  
+   **O. E. Kokten**, R. Raich  
+   *IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)*, 2027 (under review).
 
----
+## Conference Papers
 
-## Publications
+1. **Maximum Likelihood Estimation of Stable ARX Models using Randomized Coordinate Descent**  
+   **O. E. Kokten**, R. Raich  
+   *IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)*, 2025.  
+   [Paper](https://ieeexplore.ieee.org/document/10888613)
 
-
-1. **Learning Extended Forecasts of Soil Water Content via Physically-Inspired Autoregressive Models**  
-   *International Conference on Machine Learning Applications (ICMLA)*, 2024.  
-   [Link to the paper](https://ieeexplore.ieee.org/document/10903312)  
-
-2. **Maximum Likelihood Estimation of Stable ARX Models using Randomized Coordinate Descent**  
-   *International Conference on Acoustics, Speech, and Signal Processing (ICASSP)*, 2025.  
-   [Link to the paper](https://ieeexplore.ieee.org/document/10888613)
-
----
-
-
+2. **Learning Extended Forecasts of Soil Water Content via Physically-Inspired Autoregressive Models**  
+   **O. E. Kokten**, R. Raich, A. Fern, J. Holmes  
+   *International Conference on Machine Learning and Applications (ICMLA)*, 2024.  
+   [Paper](https://ieeexplore.ieee.org/document/10903312)

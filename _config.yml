@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Özmen Erkin Kökten"
 title_separator          : "-"
 name                     : &name "Özmen Erkin Kökten"
-description              : &description "PhD student in Oregon State University"
+description              : &description "PhD student at Oregon State University working on statistical signal processing: stability-constrained optimization, system identification, and estimation"
 url                      : https://erknkokten.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "erknkokten/erknkokten.github.io"
@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "Özmen Erkin Kökten"
   avatar           : "profile.png"
-  bio              : "Your biography for the left-hand sidebar"
+  bio              : "PhD student @ Oregon State University. Statistical signal processing, optimization, and system identification."
   location         : "Corvallis, Oregon"
-  employer         :
+  employer         : "Oregon State University"
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : #"http://yourfullgooglescholarurl.com"
   email            : kokteno@oregonstate.edu
@@ -102,7 +102,7 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
+  linkedin         : "erkinkokten"
   orcid            : #"http://orcid.org/yourorcidurl"
   pinterest        :
   soundcloud       :
