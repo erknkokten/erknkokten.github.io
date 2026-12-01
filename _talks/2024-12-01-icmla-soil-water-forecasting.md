@@ -9,4 +9,4 @@ date: 2024-12-01
 
 **O. E. Kokten**, R. Raich, A. Fern, J. Holmes
 
-[Paper](https://ieeexplore.ieee.org/document/10903312)
+[Paper (IEEE)](https://ieeexplore.ieee.org/document/10903312){: .btn .btn--info .btn--small}

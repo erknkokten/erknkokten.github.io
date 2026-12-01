@@ -22,9 +22,9 @@ redirect_from:
 1. **Maximum Likelihood Estimation of Stable ARX Models using Randomized Coordinate Descent**  
    **O. E. Kokten**, R. Raich  
    *IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)*, 2025.  
-   [Paper](https://ieeexplore.ieee.org/document/10888613)
+   [Paper (IEEE)](https://ieeexplore.ieee.org/document/10888613){: .btn .btn--info .btn--small}
 
 2. **Learning Extended Forecasts of Soil Water Content via Physically-Inspired Autoregressive Models**  
    **O. E. Kokten**, R. Raich, A. Fern, J. Holmes  
    *International Conference on Machine Learning and Applications (ICMLA)*, 2024.  
-   [Paper](https://ieeexplore.ieee.org/document/10903312)
+   [Paper (IEEE)](https://ieeexplore.ieee.org/document/10903312){: .btn .btn--info .btn--small}

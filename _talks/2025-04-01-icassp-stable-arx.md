@@ -9,4 +9,4 @@ date: 2025-04-01
 
 **O. E. Kokten**, R. Raich
 
-[Paper](https://ieeexplore.ieee.org/document/10888613)
+[Paper (IEEE)](https://ieeexplore.ieee.org/document/10888613){: .btn .btn--info .btn--small}
